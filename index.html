@@ -79,12 +79,20 @@
         <section class="archive-detail-section character-section" id="characters-page">
             <h2>Characters of the Clover Kingdom</h2>
             <p>Discover the Magic Knights who shape the fate of the kingdom</p>
-
-            <input
+            
+            <div class="character-header">
+                <input
             type="text"
             id="character-search"
             placeholder="Search for a character..."
             >
+
+            <select id="sort-characters">
+                <option value="default">Default order</option>
+                <option value="asc">Name: A - Z</option>
+                <option value="desc">Name: Z - A</option>
+            </select>
+            </div>
 
             <div class="character-container">
 

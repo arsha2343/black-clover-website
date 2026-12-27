@@ -393,11 +393,19 @@ footer{
     margin-bottom: 15px;
 }
 
+
+.character-header{
+    display: flex;
+    gap: 10px;
+
+}
+
 #character-search{
-    width: 100%;
+    /* width: 100%; */
+    min-width: 200px;
     max-width: 400px;
     padding: 12px 15px;
-    margin: 0 auto 30px;
+    margin-bottom : 30px;
     display: block;
 
     background-color: var(--primary-bg);
@@ -406,4 +414,25 @@ footer{
     border-radius: 8px;
     font-size: 16px;
     outline: none;
+}
+
+#sort-characters{
+    /* width: 100%; */
+    min-width: 170px;
+    max-width: 400px;
+    padding: 12px 15px;
+    margin-bottom : 30px; 
+    display: block;
+
+    background-color: var(--primary-bg);
+    color: var(--secondary-text);
+    border: 1px solid var(--accent-purple);
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+#sort-characters:hover{
+    border-color: var(--accent-gold);
+    cursor: pointer;
 }
