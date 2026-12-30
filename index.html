@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Black Clover | Magic Knights Archive.</title>
+    <title>Black Clover | Magic Knights Archive</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -81,7 +81,7 @@
             <p>Discover the Magic Knights who shape the fate of the kingdom</p>
             
             <div class="character-header">
-                <input
+            <input
             type="text"
             id="character-search"
             placeholder="Search for a character..."
@@ -92,11 +92,61 @@
                 <option value="asc">Name: A - Z</option>
                 <option value="desc">Name: Z - A</option>
             </select>
+
+            <select id="squad-filter">
+                <option value="all">All Squads</option>
+                <option value="black-bulls">Black Bulls</option>
+                <option value="golden-dawn">Golden Dawn</option>
+                <option value="crimson-lion-kings">Crimson Lion Kings</option>
+                <option value="silver-eagles">Silver Eagles</option>
+                <option value="blue-rose-knights">Blue Rose Knights</option>
+                <option value="green-praying-mantises">Green Praying Mantises</option>
+                <option value="coral-peacocks">Coral Peacocks</option>
+                <option value="purple-orcas">Purple Orcas</option>
+                <option value="aqua-deer">Aqua Deer</option>
+            </select>
+
+
+            <select id="magic-filter">
+                <option value="all">All Magic Types</option>
+                <!-- <option value="Anti magic">Anti Magic</option>
+                <option value="wind magic">Wind Magic</option>
+                <option value="watermagic">Water Magic</option>
+                <option value="lightning magic">Lightning Magic</option>
+                <option value="fire magic">Fire Magic</option>
+                <option value="Shadow magic">Shadow Magic</option>
+                <option value="Dread magic">Thread Magic</option>
+                <option value="Spatial magic">Spatial Magic</option>
+                <option value="Recombination magic">Recombination Magic</option>
+                <option value="Ceiling magic">Sealing Magic</option>
+                <option value="cotton and food magic">Cotton and Food Magic</option>
+                <option value="Trap magic">Trap Magic</option>
+                <option value="poison magic">Poison Magic</option>
+                <option value="mirror magic">Mirror Magic</option>
+                <option value="transformation magic">Transformation Magic</option>
+                <option value="Dark magic">Dark Magic</option>
+                <option value="World tree magic">World Tree Magic</option>
+                <option value="steel magic">Steel Magic</option>
+                <option value="Plant magic">Plant Magic</option>
+                <option value="briar magic">Briar Magic</option>
+                <option value="slash magic">Slash Magic</option>
+                <option value="Dream magic">Dream Magic</option>
+                <option value="Vortex magic">Vortex Magic</option>
+                <option value="permeation magic">Permeation Magic</option>
+                <option value="missed magic">Mist Magic</option>
+                <option value="Earth magic">Earth Magic</option>
+                <option value="Bronze magic">Bronze Magic</option> -->
+            </select>
             </div>
 
             <div class="character-container">
 
             </div>
+
+            <section class="favorites-section">
+                <h2>My Favorite Characters</h2>
+                <div class="favorites-container"></div>
+            </section>
 
             <button class="back-to-archive">Back to Archive</button>
         </section>
@@ -105,34 +155,206 @@
              <h2>Magic Knights Squads of the Clover Kingdom</h2>
             <p>Discover the Magic Knight squads who fight to protect the kingdom</p>
 
-            <div class="squad-container">
+            <div class="squad-header">
+                <input type="text" id="squad-search" placeholder="Search squads or captains...">
 
+                <select id="sort-squads">
+                    <option value="default">Default order</option>
+                    <option value="asc">Name: A - Z</option>
+                    <option value="desc">Name: Z - A</option>
+                </select>
             </div>
+
+            <div class="squad-container"></div>
+
+            <div class="squad-detail-container"></div>
 
             <button class="back-to-archive">Back to Archive</button>
         </section>
 
-        <section class="archive-detail-section" id="grimoires-page">
-             <h2>Grimoires of the Clover Kingdom</h2>
-            <p>Discover different kind of Grimoires who shape the magic of a magic knight</p>
+       
+        <section class="archive-detail-section grimoire-section" id="grimoires-page">
 
-            <div class="grimoire-container">
+    <h2>Grimoires of the Clover Kingdom</h2>
 
-            </div>
+    <p>
+        Discover the mysterious grimoires that hold the magical
+        potential and power of the kingdom's greatest mages.
+    </p>
 
-            <button class="back-to-archive">Back to Archive</button>
+    <div class="grimoire-container">
+
+        <article class="grimoire-card">
+            <img src="assets/images/three_leaf.jpeg"
+                 alt="Three-leaf grimoire">
+
+            <h3>Three-Leaf Grimoire</h3>
+
+            <p>
+                The standard grimoire of the Clover Kingdom,
+                representing faith, hope and love. It grants its
+                user access to spells associated with their
+                magical attribute.
+            </p>
+
+            <h4>Famous Users</h4>
+            <ul>
+                <li>Yami Sukehiro</li>
+                <li>Noelle Silva</li>
+                <li>Fuegoleon Vermillion</li>
+            </ul>
+        </article>
+
+        <article class="grimoire-card">
+            <img src="assets/images/four_leaf-grimoire.jpeg"
+                 alt="Four-leaf grimoire">
+
+            <h3>Four-Leaf Grimoire</h3>
+
+            <p>
+                An exceptionally rare grimoire associated with
+                good fortune. It represents faith, hope, love
+                and good luck, and is said to choose individuals
+                with extraordinary magical potential.
+            </p>
+
+            <h4>Famous Users</h4>
+            <ul>
+                <li>Yuno</li>
+                <li>Licht</li>
+                <li>Lumiere Silvamillion Clover</li>
+            </ul>
+        </article>
+
+        <article class="grimoire-card">
+            <img src="assets/images/five_leaf_grimoire.jpeg"
+                 alt="Five-leaf grimoire">
+
+            <h3>Five-Leaf Grimoire</h3>
+
+            <p>
+                A corrupted four-leaf grimoire associated with
+                despair. According to legend, a devil can reside
+                within a five-leaf grimoire.
+            </p>
+
+            <h4>Famous Users</h4>
+            <ul>
+                <li>Asta</li>
+                <li>Liebe</li>
+            </ul>
+        </article>
+
+    </div>
+
+    <button class="back-to-archive">Back to Archive</button>
+
         </section>
 
-        <section class="archive-detail-section" id="lore-page">
-             <h2>Lore of the Clover Kingdom</h2>
-            <p>Discover the Lore of the kingdom</p>
 
-            <div class="lore-container">
+        
+        <section class="archive-detail-section lore-section" id="lore-page">
 
-            </div>
+    <h2>The Four Great Kingdoms</h2>
 
-            <button class="back-to-archive">Back to Archive</button>
+    <p>
+        Explore the kingdoms that shape the magical world,
+        their rulers, traditions and unique identities.
+    </p>
+
+    <div class="lore-container">
+
+        <article class="lore-card">
+            <img src="assets/images/clover_kingdom.jpeg"
+                 alt="Clover Kingdom">
+
+            <h3>Clover Kingdom</h3>
+
+            <p>
+                The main setting of Black Clover, the Clover Kingdom
+                is home to the Magic Knights and the Wizard King.
+                Its society is heavily influenced by magical ability
+                and social status.
+            </p>
+
+            <h4>Notable Figures</h4>
+            <ul>
+                <li>Julius Novachrono</li>
+                <li>Asta</li>
+                <li>Yuno</li>
+                <li>Lumiere Silvamillion Clover</li>
+            </ul>
+        </article>
+
+        <article class="lore-card">
+            <img src="assets/images/spade_kingdom.jpeg"
+                 alt="Spade Kingdom">
+
+            <h3>Spade Kingdom</h3>
+
+            <p>
+                A kingdom known for its harsh environment and
+                powerful military. It was taken over by the
+                Dark Triad, who sought to use devil power
+                to achieve their ambitions.
+            </p>
+
+            <h4>Notable Figures</h4>
+            <ul>
+                <li>Dante Zogratis</li>
+                <li>Vanica Zogratis</li>
+                <li>Zenon Zogratis</li>
+                <li>Yuno</li>
+            </ul>
+        </article>
+
+        <article class="lore-card">
+            <img src="assets/images/heart_kingdom.jpeg"
+                 alt="Heart Kingdom">
+
+            <h3>Heart Kingdom</h3>
+
+            <p>
+                A kingdom rich in natural mana, known for its
+                connection to nature and the use of Mana Method.
+                Its magic is closely connected to the natural world.
+            </p>
+
+            <h4>Notable Figures</h4>
+            <ul>
+                <li>Lolopechka</li>
+                <li>Gaja</li>
+                <li>Undine</li>
+            </ul>
+        </article>
+
+        <article class="lore-card">
+            <img src="assets/images/diamond_kingdom.jpeg"
+                 alt="Diamond Kingdom">
+
+            <h3>Diamond Kingdom</h3>
+
+            <p>
+                A militaristic kingdom known for magical
+                experimentation and its attempts to develop
+                powerful warriors through scientific methods.
+            </p>
+
+            <h4>Notable Figures</h4>
+            <ul>
+                <li>Mars</li>
+                <li>Fana</li>
+                <li>Ladros</li>
+                <li>Lotus Whomalt</li>
+            </ul>
+        </article>
+
+    </div>
+
+    <button class="back-to-archive">Back to Archive</button>
+
         </section>
+
     </main>
 
     <footer>
@@ -153,6 +375,6 @@
             </nav>
         </div>
     </footer>
-    <script src="./js/script.js" defer></script>
+    <script type="module" src="./js/script.js" defer></script>
 </body>
 </html>
